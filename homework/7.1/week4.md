@@ -56,7 +56,7 @@ $-1+(-5)=$____; $-1-(-5)=$____.
 (1) $23\times(-5)-(-3)\div\frac{3}{128}$;
 (2) $-7\times(-3)\times(-0.5)+(-12)\times(-2.6)$;
 (3) $(1\frac{3}{4}-\frac{7}{8}-\frac{7}{12})\div(-\frac{7}{8})+(-\frac{7}{8})\div(1\frac{3}{4}-\frac{7}{8}-\frac{7}{12})$;
-(4) $-\left|-\frac{2}{3}\right|-\left|-\frac{1}{2}\times\frac{2}{3}\right|-\left|\frac{1}{3}-\frac{1}{4}\right|-\left|-3\right|$.
+(4) $-\lvert-\frac{2}{3}\rvert-\lvert-\frac{1}{2}\times\frac{2}{3}\rvert-\lvert\frac{1}{3}-\frac{1}{4}\rvert-\lvert-3\rvert$.
 
 9. 用计算器计算 (结果保留两位小数):
 (1) $(-36)\times128\div(-74)$;
