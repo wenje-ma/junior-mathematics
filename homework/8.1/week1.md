@@ -10,13 +10,13 @@
 
 ## 练习 | 11.1.2 三角形的高、中线与角平分线
 
-1. 如图, (1)(2)(3) 中的三个 $\angle B$ 有什么不同? 这三条 $\triangle ABC$ 的边 $BC$ 上的高 $AD$ 在各自三角形的什么位置? 你能说出其中的规律吗?
-(图: 三个三角形 (1)(2)(3), 均为 $AD \perp BC$, 垂足 $D$ 分别落在边 $BC$ 内部、与 $B$ 重合、在 $CB$ 延长线上)
+1. 如图, (1)(2)(3) 中的三个 $\angle{}B$ 有什么不同? 这三条 $\triangle{}ABC$ 的边 $BC$ 上的高 $AD$ 在各自三角形的什么位置? 你能说出其中的规律吗?
+(图: 三个三角形 (1)(2)(3), 均为 $AD\perp{}BC$, 垂足 $D$ 分别落在边 $BC$ 内部、与 $B$ 重合、在 $CB$ 延长线上)
 
 2. 填空:
-(1) 如下页图 (1), $AD$, $BE$, $CF$ 是 $\triangle ABC$ 的三条中线, 则 $AB=2$____, $BD=$____, $AE=\frac{1}{2}$____.
-(2) 如下页图 (2), $AD$, $BE$, $CF$ 是 $\triangle ABC$ 的三条角平分线, 则 $\angle 1=$____, $\angle 3=\frac{1}{2}$____, $\angle ACB=2$____.
-(图: 图 (1) 三角形 ABC 中三条中线 AD, BE, CF 交于一点; 图 (2) 三角形 ABC 中三条角平分线 AD, BE, CF 交于一点, 标出 $\angle 1$, $\angle 2$, $\angle 3$, $\angle 4$)
+(1) 如下页图 (1), $AD$, $BE$, $CF$ 是 $\triangle{}ABC$ 的三条中线, 则 $AB=2$____, $BD=$____, $AE=\frac{1}{2}$____.
+(2) 如下页图 (2), $AD$, $BE$, $CF$ 是 $\triangle{}ABC$ 的三条角平分线, 则 $\angle1=$____, $\angle3=\frac{1}{2}$____, $\angle{}ACB=2$____.
+(图: 图 (1) 三角形 ABC 中三条中线 AD, BE, CF 交于一点; 图 (2) 三角形 ABC 中三条角平分线 AD, BE, CF 交于一点, 标出 $\angle1$, $\angle2$, $\angle3$, $\angle4$)
 
 ## 练习 | 11.1.3 三角形的稳定性
 
@@ -33,13 +33,13 @@
 2. 长为 $10$, $7$, $5$, $3$ 的四根木条, 选其中三根组成三角形, 有几种选法? 为什么?
 
 3. 对于下面每个三角形, 过顶点 $A$ 画出中线、角平分线和高.
-(图: 三个三角形 (1)(2)(3), 顶点均为 A, 底边为 BC; 其中 (2) 中 $\angle B$ 为直角)
+(图: 三个三角形 (1)(2)(3), 顶点均为 A, 底边为 BC; 其中 (2) 中 $\angle{}B$ 为直角)
 
-4. 如图, 在 $\triangle ABC$ 中, $AE$ 是中线, $AD$ 是角平分线, $AF$ 是高. 填空:
+4. 如图, 在 $\triangle{}ABC$ 中, $AE$ 是中线, $AD$ 是角平分线, $AF$ 是高. 填空:
 (1) $BE=$____$=\frac{1}{2}$____;
-(2) $\angle BAD=$____$=\frac{1}{2}$____;
-(3) $\angle AFB=$____$=90^{\circ}$;
-(4) $S_{\triangle ABC}=$____.
+(2) $\angle{}BAD=$____$=\frac{1}{2}$____;
+(3) $\angle{}AFB=$____$=90^{\circ}$;
+(4) $S_{\triangle{}ABC}=$____.
 (图: 三角形 ABC, 点 E, D, F 均在边 BC 上, 依次为 E, D, F)
 
 5. 选择题.
@@ -49,49 +49,49 @@
 
 综合运用
 
-6. 一个等腰三角形的一边长为 $6\ \mathrm{cm}$, 周长为 $20\ \mathrm{cm}$, 求其他两边的长.
+6. 一个等腰三角形的一边长为 $6\,\mathrm{cm}$, 周长为 $20\,\mathrm{cm}$, 求其他两边的长.
 
 7. (1) 已知等腰三角形的一边长等于 $5$, 一边长等于 $6$, 求它的周长;
 (2) 已知等腰三角形的一边长等于 $4$, 一边长等于 $9$, 求它的周长.
 
-8. 如图, 在 $\triangle ABC$ 中, $AB=2$, $BC=4$. $\triangle ABC$ 的高 $AD$ 与 $CE$ 的比是多少? (提示: 利用三角形的面积公式.)
+8. 如图, 在 $\triangle{}ABC$ 中, $AB=2$, $BC=4$. $\triangle{}ABC$ 的高 $AD$ 与 $CE$ 的比是多少? (提示: 利用三角形的面积公式.)
 (图: 三角形 ABC, 高 AD 与高 CE 相交, 图中标出直角符号)
 
 拓广探索
 
-9. 如图, $AD$ 是 $\triangle ABC$ 的角平分线, $DE \parallel AC$, $DE$ 交 $AB$ 于点 $E$, $DF \parallel AB$, $DF$ 交 $AC$ 于点 $F$. 图中 $\angle 1$ 与 $\angle 2$ 有什么关系? 为什么?
-(图: 三角形 ABC, D 在边 BC 上, E 在 AB 上, F 在 AC 上, 连接 DE, DF, 标出 $\angle 1$, $\angle 2$)
+9. 如图, $AD$ 是 $\triangle{}ABC$ 的角平分线, $DE\parallel{}AC$, $DE$ 交 $AB$ 于点 $E$, $DF\parallel{}AB$, $DF$ 交 $AC$ 于点 $F$. 图中 $\angle1$ 与 $\angle2$ 有什么关系? 为什么?
+(图: 三角形 ABC, D 在边 BC 上, E 在 AB 上, F 在 AC 上, 连接 DE, DF, 标出 $\angle1$, $\angle2$)
 
 10. 要使四边形木架 (用 $4$ 根木条钉成) 不变形, 至少要再钉上几根木条? 五边形木架和六边形木架呢?
 (图: 四边形木架、五边形木架、六边形木架各一个)
 
 ## 练习 | 11.2.1 三角形的内角
 
-1. 如图, 从 $A$ 处观测 $C$ 处的仰角 $\angle CAD=30^{\circ}$, 从 $B$ 处观测 $C$ 处的仰角 $\angle CBD=45^{\circ}$. 从 $C$ 处观测 $A$, $B$ 两处的视角 $\angle ACB$ 是多少度?
+1. 如图, 从 $A$ 处观测 $C$ 处的仰角 $\angle{}CAD=30^{\circ}$, 从 $B$ 处观测 $C$ 处的仰角 $\angle{}CBD=45^{\circ}$. 从 $C$ 处观测 $A$, $B$ 两处的视角 $\angle{}ACB$ 是多少度?
 (图: A, B, D 在同一条水平线上, CD 垂直于 AD, C 在 D 的正上方)
 
-2. 如图, 一种滑翔伞的形状是左右对称的四边形 $ABCD$, 其中 $\angle A=150^{\circ}$, $\angle B=\angle D=40^{\circ}$. 求 $\angle C$ 的度数.
-(图: 四边形 ABCD, 左右对称, 标出 $\angle A=150^{\circ}$, $\angle B=\angle D=40^{\circ}$)
+2. 如图, 一种滑翔伞的形状是左右对称的四边形 $ABCD$, 其中 $\angle{}A=150^{\circ}$, $\angle{}B=\angle{}D=40^{\circ}$. 求 $\angle{}C$ 的度数.
+(图: 四边形 ABCD, 左右对称, 标出 $\angle{}A=150^{\circ}$, $\angle{}B=\angle{}D=40^{\circ}$)
 
 ## 练习 | 11.2.1 三角形的内角
 
-1. 如图, $\angle ACB=90^{\circ}$, $CD \perp AB$, 垂足为 $D$. $\angle ACD$ 与 $\angle B$ 有什么关系? 为什么?
-(图: 直角三角形 ACB, $\angle ACB=90^{\circ}$, CD 垂直于 AB, 垂足 D)
+1. 如图, $\angle{}ACB=90^{\circ}$, $CD\perp{}AB$, 垂足为 $D$. $\angle{}ACD$ 与 $\angle{}B$ 有什么关系? 为什么?
+(图: 直角三角形 ACB, $\angle{}ACB=90^{\circ}$, CD 垂直于 AB, 垂足 D)
 
-2. 如图, $\angle C=90^{\circ}$, $\angle 1=\angle 2$, $\triangle ADE$ 是直角三角形吗? 为什么?
-(图: 三角形 ABC, $\angle C=90^{\circ}$, E 在边 AC 上, D 在 AB 上, 连接 DE, 标出 $\angle 1$ 在 $\angle AEC$ 内、$\angle 2$ 在 $\angle B$ 处)
+2. 如图, $\angle{}C=90^{\circ}$, $\angle1=\angle2$, $\triangle{}ADE$ 是直角三角形吗? 为什么?
+(图: 三角形 ABC, $\angle{}C=90^{\circ}$, E 在边 AC 上, D 在 AB 上, 连接 DE, 标出 $\angle1$ 在 $\angle{}AEC$ 内、$\angle2$ 在 $\angle{}B$ 处)
 
 ## 练习 | 11.2.2 三角形的外角
 
-说出下列图形中 $\angle 1$ 和 $\angle 2$ 的度数:
-(图: (1) 三角形内角 $60^{\circ}$, $80^{\circ}$, 顶点处外角标 $\angle 1$, $\angle 2$; (2) 三角形内角 $30^{\circ}$, $40^{\circ}$, 三角形外一点连成两个外角, 标 $\angle 1$, $\angle 2$; (3) 直角三角形一锐角 $40^{\circ}$, 标 $\angle 1$, $\angle 2$; (4) 三角形 ABC 中 $\angle B=40^{\circ}$, $\angle A=70^{\circ}$, 延长 BC 到 D, CE 平分 $\angle ACD$, 标 $\angle 1$, $\angle 2$; (5) 三角形内角 $60^{\circ}$, $20^{\circ}$, 另一角 $60^{\circ}$, 标 $\angle 1$, $\angle 2$; (6) 两个直角三角形拼合, 标 $\angle 1$, $\angle 2$)
+说出下列图形中 $\angle1$ 和 $\angle2$ 的度数:
+(图: (1) 三角形内角 $60^{\circ}$, $80^{\circ}$, 顶点处外角标 $\angle1$, $\angle2$; (2) 三角形内角 $30^{\circ}$, $40^{\circ}$, 三角形外一点连成两个外角, 标 $\angle1$, $\angle2$; (3) 直角三角形一锐角 $40^{\circ}$, 标 $\angle1$, $\angle2$; (4) 三角形 ABC 中 $\angle{}B=40^{\circ}$, $\angle{}A=70^{\circ}$, 延长 BC 到 D, CE 平分 $\angle{}ACD$, 标 $\angle1$, $\angle2$; (5) 三角形内角 $60^{\circ}$, $20^{\circ}$, 另一角 $60^{\circ}$, 标 $\angle1$, $\angle2$; (6) 两个直角三角形拼合, 标 $\angle1$, $\angle2$)
 
 ## 习题 11.2 | 11.2 与三角形有关的角
 
 复习巩固
 
 1. 求出下列图形中的 $x$ 的值:
-(图: (1) 三角形, 已知两角 $39^{\circ}$, $108^{\circ}$, 第三角为 $x^{\circ}$; (2) 三角形, 三个角均为 $x^{\circ}$; (3) 三角形, 顶角 $72^{\circ}$, 两底角均为 $x^{\circ}$; (4) 三角形, 一角为 $x^{\circ}$, 另一角为 $(x-36)^{\circ}$, 第三角为 $(x+36)^{\circ}$)
+(图: (1) 三角形, 已知两角 $39^{\circ}$, $108^{\circ}$, 第三角为 $x^{\circ}$; (2) 三角形, 三个角均为 $x^{\circ}$; (3) 三角形, 顶角 $72^{\circ}$, 两底角均为 $x^{\circ}$; (4) 三角形, 一角为 $x^{\circ}$, 另一角为 $\left(x-36\right)^{\circ}$, 第三角为 $\left(x+36\right)^{\circ}$)
 
 2. (1) 一个三角形最多有几个直角? 为什么?
 (2) 一个三角形最多有几个钝角? 为什么?

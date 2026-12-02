@@ -5,21 +5,21 @@
 1. $6$ 时整, 钟表的时针和分针构成多少度的角? $8$ 时呢? $8$ 时 $30$ 分呢?
 
 2. (1) $35^\circ$ 等于多少分? 等于多少秒?
-(2) $38^\circ 15'$ 和 $38.15^\circ$ 相等吗? 如不相等, 哪一个更大?
+(2) $38^\circ15'$ 和 $38.15^\circ$ 相等吗? 如不相等, 哪一个更大?
 
 3. 从蜂巢的入口处看, 蜂巢由许多正六边形 (六条边相等, 六个角也相等) 构成, 按图示的方法, 利用三角尺和圆规画出一个正六边形.
 (图: 蜂巢实物照片; 右侧圆内接正六边形作法图, 标注 $60^\circ$)
 
 ## 练习 | 4.3 角
 
-1. 估计图中 $\angle 1$ 与 $\angle 2$ 的大小关系, 并用适当的方法检验.
-(图: 两组角, 分别标 $\angle 1$, $\angle 2$)
+1. 估计图中 $\angle1$ 与 $\angle2$ 的大小关系, 并用适当的方法检验.
+(图: 两组角, 分别标 $\angle1$, $\angle2$)
 
 2. 如图, 把一个蛋糕等分成 $8$ 份, 每份中的角是多少度? 如果要使每份中的角是 $15^\circ$, 这个蛋糕应等分成多少份?
 (图: 圆形蛋糕, 切成若干份)
 
-3. 如图, $O$ 是直线 $AB$ 上一点, $OC$ 是 $\angle AOB$ 的平分线, $\angle COD=31^\circ 28'$, 求 $\angle AOD$ 的度数.
-(图: 直线 $AB$ 上有点 $O$, $OC\perp AB$, $OD$ 在 $\angle BOC$ 内)
+3. 如图, $O$ 是直线 $AB$ 上一点, $OC$ 是 $\angle{}AOB$ 的平分线, $\angle{}COD=31^\circ28'$, 求 $\angle{}AOD$ 的度数.
+(图: 直线 $AB$ 上有点 $O$, $OC\perp{}AB$, $OD$ 在 $\angle{}BOC$ 内)
 
 ## 练习 | 4.3 角
 
@@ -35,23 +35,23 @@
 2. 凭你的感觉画出 $30^\circ$, $45^\circ$, $90^\circ$, $120^\circ$, $135^\circ$ 的角, 再用量角器量一量, 你画的准确度如何?
 
 3. 计算:
-(1) $48^\circ 39'+67^\circ 31'$; (2) $21^\circ 17'\times 5$.
+(1) $48^\circ39'+67^\circ31'$; (2) $21^\circ17'\times5$.
 
-4. 如果 $\angle 1=\angle 2$, $\angle 2=\angle 3$, 则 $\angle 1$____$\angle 3$;
-如果 $\angle 1>\angle 2$, $\angle 2>\angle 3$, 则 $\angle 1$____$\angle 3$.
+4. 如果 $\angle1=\angle2$, $\angle2=\angle3$, 则 $\angle1$____$\angle3$;
+如果 $\angle1>\angle2$, $\angle2>\angle3$, 则 $\angle1$____$\angle3$.
 
-5. 如图, $BD$ 和 $CE$ 分别是 $\angle ABC$ 和 $\angle ACB$ 的平分线, 且 $\angle DBC=\angle ECB=31^\circ$, 求 $\angle ABC$ 和 $\angle ACB$ 的度数, 它们相等吗?
+5. 如图, $BD$ 和 $CE$ 分别是 $\angle{}ABC$ 和 $\angle{}ACB$ 的平分线, 且 $\angle{}DBC=\angle{}ECB=31^\circ$, 求 $\angle{}ABC$ 和 $\angle{}ACB$ 的度数, 它们相等吗?
 (图: 三角形 $ABC$, $BD$, $CE$ 分别为角平分线)
 
 6. 按图填空:
-(1) $\angle AOB+\angle BOC=$____;
-(2) $\angle AOC+\angle COD=$____;
-(3) $\angle BOD-\angle COD=$____;
-(4) $\angle AOD-$____$=\angle AOB$.
+(1) $\angle{}AOB+\angle{}BOC=$____;
+(2) $\angle{}AOC+\angle{}COD=$____;
+(3) $\angle{}BOD-\angle{}COD=$____;
+(4) $\angle{}AOD-$____$=\angle{}AOB$.
 (图: 从点 $O$ 引射线 $OA$, $OB$, $OC$, $OD$, 依次排列)
 
-7. 如图, 要测量两堵围墙所形成的 $\angle AOB$ 的度数, 但人不能进入围墙, 如何测量?
-(图: 两堵墙构成角 $\angle AOB$)
+7. 如图, 要测量两堵围墙所形成的 $\angle{}AOB$ 的度数, 但人不能进入围墙, 如何测量?
+(图: 两堵墙构成角 $\angle{}AOB$)
 
 8. 按照上北下南, 左西右东的规定画出表示东南西北的十字线, 然后在图上画出表示下列方向的射线:
 (1) 北偏西 $30^\circ$; (2) 南偏东 $60^\circ$;
@@ -59,15 +59,15 @@
 
 综合运用
 
-9. 如图, $OB$ 是 $\angle AOC$ 的平分线, $OD$ 是 $\angle COE$ 的平分线.
-(1) 如果 $\angle AOB=40^\circ$, $\angle DOE=30^\circ$, 那么 $\angle BOD$ 是多少度?
-(2) 如果 $\angle AOE=140^\circ$, $\angle COD=30^\circ$, 那么 $\angle AOB$ 是多少度?
+9. 如图, $OB$ 是 $\angle{}AOC$ 的平分线, $OD$ 是 $\angle{}COE$ 的平分线.
+(1) 如果 $\angle{}AOB=40^\circ$, $\angle{}DOE=30^\circ$, 那么 $\angle{}BOD$ 是多少度?
+(2) 如果 $\angle{}AOE=140^\circ$, $\angle{}COD=30^\circ$, 那么 $\angle{}AOB$ 是多少度?
 (图: 从点 $O$ 引射线 $OA$, $OB$, $OC$, $OD$, $OE$, 依次排列)
 
 10. 如图, 一个齿轮有 $15$ 个齿, 每相邻两齿中心线间的夹角都相等, 这个夹角是多少度? 如果是 $22$ 个齿的齿轮, 这个夹角又是多少度 (精确到分)?
 (图: 齿轮, 标注相邻两齿中心线夹角 $\alpha$)
 
-11. 如图, 将一副三角尺按不同位置摆放, 在哪种摆放方式中 $\angle \alpha$ 与 $\angle \beta$ 互余? 在哪种摆放方式中 $\angle \alpha$ 与 $\angle \beta$ 互补? 在哪种摆放方式中 $\angle \alpha$ 与 $\angle \beta$ 相等?
+11. 如图, 将一副三角尺按不同位置摆放, 在哪种摆放方式中 $\angle\alpha$ 与 $\angle\beta$ 互余? 在哪种摆放方式中 $\angle\alpha$ 与 $\angle\beta$ 互补? 在哪种摆放方式中 $\angle\alpha$ 与 $\angle\beta$ 相等?
 (图: 四种摆放方式 (1)(2)(3)(4), 各标 $\alpha$, $\beta$)
 
 12. 如图, $A$ 地和 $B$ 地都是海上观测站, 从 $A$ 地发现它的北偏东 $60^\circ$ 方向有一艘船, 同时, 从 $B$ 地发现这艘船在它北偏东 $30^\circ$ 方向. 试在图中确定这艘船的位置.
@@ -80,8 +80,8 @@
 
 14. 画几个不同的四边形, 使每个四边形中都有 $30^\circ$, $90^\circ$, $105^\circ$ 的角, 量一量这些四边形中另一个角的度数, 你能发现什么规律?
 
-15. (1) 图 (1) 中, 射线 $AD$, $BE$, $CF$ 构成 $\angle 1$, $\angle 2$, $\angle 3$, 量出 $\angle 1$, $\angle 2$, $\angle 3$, 并计算 $\angle 1+\angle 2+\angle 3$. 画出几个类似的图, 计算相应的三个角的和, 你有什么发现?
-(图: (1) 三角形 $ABC$ 三边延长, 形成三个外角 $\angle 1$, $\angle 2$, $\angle 3$)
-(2) 类似地, 量出图 (2) 中 $\angle 1$, $\angle 2$, $\angle 3$, $\angle 4$, 计算 $\angle 1+\angle 2+\angle 3+\angle 4$. 再换几个类似的图试试, 你有什么发现?
-(图: (2) 四边形各边延长, 形成四个外角 $\angle 1$, $\angle 2$, $\angle 3$, $\angle 4$)
+15. (1) 图 (1) 中, 射线 $AD$, $BE$, $CF$ 构成 $\angle1$, $\angle2$, $\angle3$, 量出 $\angle1$, $\angle2$, $\angle3$, 并计算 $\angle1+\angle2+\angle3$. 画出几个类似的图, 计算相应的三个角的和, 你有什么发现?
+(图: (1) 三角形 $ABC$ 三边延长, 形成三个外角 $\angle1$, $\angle2$, $\angle3$)
+(2) 类似地, 量出图 (2) 中 $\angle1$, $\angle2$, $\angle3$, $\angle4$, 计算 $\angle1+\angle2+\angle3+\angle4$. 再换几个类似的图试试, 你有什么发现?
+(图: (2) 四边形各边延长, 形成四个外角 $\angle1$, $\angle2$, $\angle3$, $\angle4$)
 综合 (1)(2) 的发现, 你还能进一步得到什么猜想?

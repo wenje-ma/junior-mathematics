@@ -12,14 +12,14 @@
 复习巩固
 
 1. 计算:
-(1) $\sqrt{24} \times \sqrt{27}$; (2) $\sqrt{6} \times (-\sqrt{15})$;
-(3) $\sqrt{18} \times \sqrt{20} \times \sqrt{75}$; (4) $\sqrt{3^{2}} \times 4^{3} \times 5$.
+(1) $\sqrt{24}\times\sqrt{27}$; (2) $\sqrt{6}\times\left(-\sqrt{15}\right)$;
+(3) $\sqrt{18}\times\sqrt{20}\times\sqrt{75}$; (4) $\sqrt{3^{2}}\times4^{3}\times5$.
 
 2. 计算:
-(1) $\sqrt{18} \div \sqrt{8}$; (2) $\frac{4\sqrt{15}}{2\sqrt{5}}$; (3) $\sqrt{1\frac{2}{3}} \div \sqrt{\frac{5}{6}}$; (4) $\frac{2\sqrt{x^{2}y}}{3\sqrt{xy}}$.
+(1) $\sqrt{18}\div\sqrt{8}$; (2) $\frac{4\sqrt{15}}{2\sqrt{5}}$; (3) $\sqrt{1\frac{2}{3}}\div\sqrt{\frac{5}{6}}$; (4) $\frac{2\sqrt{x^{2}y}}{3\sqrt{xy}}$.
 
 3. 化简:
-(1) $\sqrt{4 \times 49}$; (2) $\sqrt{300}$; (3) $\sqrt{\frac{9}{49}}$; (4) $\sqrt{\frac{a^{2}b}{4c^{2}}}$.
+(1) $\sqrt{4\times49}$; (2) $\sqrt{300}$; (3) $\sqrt{\frac{9}{49}}$; (4) $\sqrt{\frac{a^{2}b}{4c^{2}}}$.
 
 4. 化简:
 (1) $\frac{\sqrt{12}}{2}$; (2) $\frac{3}{\sqrt{6}}$; (3) $\frac{\sqrt{2}}{3\sqrt{40}}$; (4) $\frac{5n}{3\sqrt{n}}$; (5) $\frac{2xy}{\sqrt{2x}}$; (6) $\frac{-\sqrt{45y^{2}}}{3\sqrt{5y}}$.
@@ -39,10 +39,10 @@
 (2) 已知 $S=242$, 求 $a$.
 
 8. 计算:
-(1) $\sqrt{0.4} \times \sqrt{3.6}$; (2) $\sqrt{\frac{2}{3}} \times \sqrt{\frac{27}{8}}$;
-(3) $\frac{\sqrt{8}}{3\sqrt{40}} \times \sqrt{5}$; (4) $\sqrt{27} \times \sqrt{50} \div \sqrt{6}$.
+(1) $\sqrt{0.4}\times\sqrt{3.6}$; (2) $\sqrt{\frac{2}{3}}\times\sqrt{\frac{27}{8}}$;
+(3) $\frac{\sqrt{8}}{3\sqrt{40}}\times\sqrt{5}$; (4) $\sqrt{27}\times\sqrt{50}\div\sqrt{6}$.
 
-9. 已知 $\sqrt{2} \approx 1.414$, 求 $\sqrt{\frac{1}{2}}$ 与 $\sqrt{8}$ 的近似值.
+9. 已知 $\sqrt{2}\approx1.414$, 求 $\sqrt{\frac{1}{2}}$ 与 $\sqrt{8}$ 的近似值.
 
 10. 设长方形的面积为 $S$, 相邻两边长分别为 $a$, $b$. 已知 $S=4\sqrt{3}$, $a=\sqrt{15}$, 求 $b$.
 
@@ -50,14 +50,14 @@
 
 拓广探索
 
-12. 如图, 从一个大正方形中裁去面积为 $15\ \mathrm{cm^{2}}$ 和 $24\ \mathrm{cm^{2}}$ 的两个小正方形, 求留下部分的面积.
-(图: 大正方形右上角为 $15\ \mathrm{cm^{2}}$ 的小正方形, 左下角为 $24\ \mathrm{cm^{2}}$ 的小正方形, 其余为阴影)
+12. 如图, 从一个大正方形中裁去面积为 $15\,\mathrm{cm^{2}}$ 和 $24\,\mathrm{cm^{2}}$ 的两个小正方形, 求留下部分的面积.
+(图: 大正方形右上角为 $15\,\mathrm{cm^{2}}$ 的小正方形, 左下角为 $24\,\mathrm{cm^{2}}$ 的小正方形, 其余为阴影)
 
 13. 用计算器计算:
-(1) $\sqrt{9 \times 9+19}$; (2) $\sqrt{99 \times 99+199}$;
-(3) $\sqrt{999 \times 999+1\ 999}$; (4) $\sqrt{9\ 999 \times 9\ 999+19\ 999}$.
+(1) $\sqrt{9\times9+19}$; (2) $\sqrt{99\times99+199}$;
+(3) $\sqrt{999\times999+1\,999}$; (4) $\sqrt{9\,999\times9\,999+19\,999}$.
 观察上面几题的结果, 你能发现什么规律? 用你发现的规律直接写出下题的结果:
-$\sqrt{99\cdots9 \times 99\cdots9+199\cdots9}=$____ (其中 $9$ 各有 $n$ 个).
+$\sqrt{99\cdots9\times99\cdots9+199\cdots9}=$____ (其中 $9$ 各有 $n$ 个).
 
 ## 练习 | 16.3 二次根式的加减
 
@@ -69,8 +69,8 @@ $\sqrt{99\cdots9 \times 99\cdots9+199\cdots9}=$____ (其中 $9$ 各有 $n$ 个).
 2. 计算:
 (1) $2\sqrt{7}-6\sqrt{7}$;
 (2) $\sqrt{80}-\sqrt{20}+\sqrt{5}$;
-(3) $\sqrt{18}+(\sqrt{98}-\sqrt{27})$;
-(4) $(\sqrt{24}+\sqrt{0.5})-\left(\sqrt{\frac{1}{8}}-\sqrt{6}\right)$.
+(3) $\sqrt{18}+\left(\sqrt{98}-\sqrt{27}\right)$;
+(4) $\left(\sqrt{24}+\sqrt{0.5}\right)-\left(\sqrt{\frac{1}{8}}-\sqrt{6}\right)$.
 
 3. 如图, 两个圆的圆心相同, 它们的面积分别是 $12.56$ 和 $25.12$, 求圆环的宽度 $d$ ($\pi$ 取 $3.14$, 结果保留小数点后两位).
 (图: 两个同心圆, 圆环宽度标为 $d$, 圆心为 O)

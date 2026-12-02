@@ -8,7 +8,7 @@
 
 5. 某商店以每辆 250 元的进价购入 200 辆自行车, 并以每辆 275 元的价格销售. 两个月后自行车的销售款已超过这批自行车的进货款, 这时至少已售出多少辆自行车?
 
-6. 长跑比赛中, 张华跑在前面, 在离终点 $100\ \mathrm{m}$ 时他以 $4\ \mathrm{m/s}$ 的速度向终点冲刺, 在他身后 $10\ \mathrm{m}$ 的李明需以多快的速度同时开始冲刺, 才能够在张华之前到达终点?
+6. 长跑比赛中, 张华跑在前面, 在离终点 $100\,\mathrm{m}$ 时他以 $4\,\mathrm{m/s}$ 的速度向终点冲刺, 在他身后 $10\,\mathrm{m}$ 的李明需以多快的速度同时开始冲刺, 才能够在张华之前到达终点?
 
 7. 某工厂前年有员工 280 人, 去年经过结构改革减员 40 人, 全厂年利润增加 100 万元, 人均创利至少增加 6 000 元, 前年全厂年利润至少是多少?
 
@@ -18,13 +18,13 @@
 
 拓广探索
 
-10. 求不等式 $5x-1>3(x+1)$ 与 $\frac{1}{2}x-1<7-\frac{3}{2}x$ 的解集的公共部分.
+10. 求不等式 $5x-1>3\left(x+1\right)$ 与 $\frac{1}{2}x-1<7-\frac{3}{2}x$ 的解集的公共部分.
 
 ## 练习 | 9.3 一元一次不等式组
 
 1. 解下列不等式组:
-(1) $\begin{cases}2x>1-x,\\ x+2<4x-1;\end{cases}$ (2) $\begin{cases}x-5>1+2x,\\ 3x+2 \leqslant 4x;\end{cases}$
-(3) $\begin{cases}\frac{2}{3}x+5>1-x,\\ x-1 \leqslant \frac{3}{4}x-\frac{1}{8}.\end{cases}$
+(1) $\begin{cases}2x>1-x,\\x+2<4x-1;\end{cases}$ (2) $\begin{cases}x-5>1+2x,\\3x+2\leqslant4x;\end{cases}$
+(3) $\begin{cases}\frac{2}{3}x+5>1-x,\\x-1\leqslant\frac{3}{4}x-\frac{1}{8}.\end{cases}$
 
 2. $x$ 取哪些正整数值时, 不等式 $x+3>6$ 与 $2x-1<10$ 都成立?
 
@@ -33,27 +33,31 @@
 复习巩固
 
 1. 解下列不等式组:
-(1) $\begin{cases}x-1<3,\\ x+1<3;\end{cases}$ (2) $\begin{cases}x-1>3,\\ x+1>3;\end{cases}$
-(3) $\begin{cases}x-1<3,\\ x+1>3;\end{cases}$ (4) $\begin{cases}x-1>3,\\ x+1<3.\end{cases}$
+(1) $\begin{cases}x-1<3,\\x+1<3;\end{cases}$ (2) $\begin{cases}x-1>3,\\x+1>3;\end{cases}$
+(3) $\begin{cases}x-1<3,\\x+1>3;\end{cases}$ (4) $\begin{cases}x-1>3,\\x+1<3.\end{cases}$
 
 2. 解下列不等式组:
-(1) $\begin{cases}2x-1>0,\\ x+1 \leqslant 3;\end{cases}$ (2) $\begin{cases}-3x-1>3,\\ 2x+1>3;\end{cases}$
-(3) $\begin{cases}3(x-1)+13>5x-2(5-x),\\ 5-(2x+1)<3-6x;\end{cases}$ (4) $\begin{cases}x-3(x-2) \geqslant 4,\\ \frac{1+2x}{3}>x-1;\end{cases}$
-(5) $\begin{cases}x-3(x-2) \geqslant 4,\\ \frac{2x-1}{5}>\frac{x+1}{2};\end{cases}$ (6) $\begin{cases}\frac{1}{2}(x+4)<2,\\ \frac{x+2}{2}>\frac{x+3}{3}.\end{cases}$
+(1) $\begin{cases}2x-1>0,\\x+1\leqslant3;\end{cases}$ (2) $\begin{cases}-3x-1>3,\\2x+1>3;\end{cases}$
+(3) $\begin{cases}3\left(x-1\right)+13>5x-2\left(5-x\right),\\5-\left(2x+1\right)<3-6x;\end{cases}$ (4) $\begin{cases}x-3\left(x-2\right)\geqslant4,\\\frac{1+2x}{3}>x-1;\end{cases}$
+(5) $\begin{cases}x-3\left(x-2\right)\geqslant4,\\\frac{2x-1}{5}>\frac{x+1}{2};\end{cases}$ (6) $\begin{cases}\frac{1}{2}\left(x+4\right)<2,\\\frac{x+2}{2}>\frac{x+3}{3}.\end{cases}$
 
 综合运用
 
 3. $x$ 取哪些整数值时, 不等式
-$$4(x-0.3)<0.5x+5.8$$
+
+$$4\left(x-0.3\right)<0.5x+5.8$$
+
 与
+
 $$3+x>\frac{1}{2}x+1$$
+
 都成立?
 
-4. $x$ 取哪些整数值时, $2 \leqslant 3x-7<8$ 成立?
+4. $x$ 取哪些整数值时, $2\leqslant3x-7<8$ 成立?
 
 拓广探索
 
-5. 你能求三个不等式 $5x-1>3(x+1)$, $\frac{1}{2}x-1>3-\frac{3}{2}x$, $x-1<3x+1$ 的解集的公共部分吗?
+5. 你能求三个不等式 $5x-1>3\left(x+1\right)$, $\frac{1}{2}x-1>3-\frac{3}{2}x$, $x-1<3x+1$ 的解集的公共部分吗?
 
 6. 把一些书分给几名同学, 如果每人分 3 本, 那么余 8 本; 如果前面的每名同学分 5 本, 那么最后一人就分不到 3 本. 这些书有多少本? 共有多少人?
 

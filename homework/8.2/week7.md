@@ -23,7 +23,7 @@
 (2) 如何从一块长方形木板中裁出一块最大的正方形木板呢?
 (图: 长方形纸片折一角后剪出的正方形, 虚线示裁剪线, 标出 (第1(1)题))
 
-2. 如图, $ABCD$ 是一块正方形场地. 小华和小芳在 $AB$ 边上取定了一点 $E$, 测量知, $EC=30\ \mathrm{m}$, $EB=10\ \mathrm{m}$. 这块场地的面积和对角线长分别是多少?
+2. 如图, $ABCD$ 是一块正方形场地. 小华和小芳在 $AB$ 边上取定了一点 $E$, 测量知, $EC=30\,\mathrm{m}$, $EB=10\,\mathrm{m}$. 这块场地的面积和对角线长分别是多少?
 (图: 正方形 ABCD, E 在 AB 上, 连接 EC, 标出 (第2题))
 
 3. 满足下列条件的四边形是不是正方形? 为什么?
@@ -36,22 +36,22 @@
 
 复习巩固
 
-1. 如图, 四边形 $ABCD$ 是平行四边形, 对角线 $AC$, $BD$ 相交于点 $O$, 且 $\angle 1=\angle 2$. 它是一个矩形吗? 为什么?
-(图: 平行四边形 ABCD, 对角线交于 O, 标出 $\angle 1$, $\angle 2$, 标出 (第1题))
+1. 如图, 四边形 $ABCD$ 是平行四边形, 对角线 $AC$, $BD$ 相交于点 $O$, 且 $\angle1=\angle2$. 它是一个矩形吗? 为什么?
+(图: 平行四边形 ABCD, 对角线交于 O, 标出 $\angle1$, $\angle2$, 标出 (第1题))
 
 2. 求证: 四个角都相等的四边形是矩形.
 
 3. 一个木匠要制作矩形的踏板. 他在一个对边平行的长木板上分别沿与长边垂直的方向锯了两次, 就能得到矩形踏板. 为什么?
 (图: 木匠在长木板上锯切的照片, 标出 (第3题))
 
-4. 在 $\mathrm{Rt}\triangle ABC$ 中, $\angle C=90^{\circ}$, $AB=2AC$. 求 $\angle A$, $\angle B$ 的度数.
+4. 在 $\mathrm{Rt}\triangle{}ABC$ 中, $\angle{}C=90^{\circ}$, $AB=2AC$. 求 $\angle{}A$, $\angle{}B$ 的度数.
 
-5. 如图, 四边形 $ABCD$ 是菱形, $\angle ACD=30^{\circ}$, $BD=6$. 求:
-(1) $\angle BAD$, $\angle ABC$ 的度数;
+5. 如图, 四边形 $ABCD$ 是菱形, $\angle{}ACD=30^{\circ}$, $BD=6$. 求:
+(1) $\angle{}BAD$, $\angle{}ABC$ 的度数;
 (2) $AB$, $AC$ 的长.
 (图: 菱形 ABCD, 对角线交于 O, 标出 (第5题))
 
-6. 如图, $AE\parallel BF$, $AC$ 平分 $\angle BAD$, 且交 $BF$ 于点 $C$, $BD$ 平分 $\angle ABC$, 且交 $AE$ 于点 $D$, 连接 $CD$. 求证: 四边形 $ABCD$ 是菱形.
+6. 如图, $AE\parallel{}BF$, $AC$ 平分 $\angle{}BAD$, 且交 $BF$ 于点 $C$, $BD$ 平分 $\angle{}ABC$, 且交 $AE$ 于点 $D$, 连接 $CD$. 求证: 四边形 $ABCD$ 是菱形.
 (图: 两条平行线 AE, BF 之间的四边形 ABCD, 对角线交于 O, 标出 (第6题))
 
 综合运用
@@ -62,8 +62,8 @@
 8. 如图, 为了做一个无盖纸盒, 小明先在一块矩形硬纸板的四角画出四个相同的正方形, 用剪刀剪下, 然后把纸板的四边沿虚线折起, 并用胶带粘好, 一个无盖纸盒就做成了. 纸盒的底面是什么形状? 为什么?
 (图: 矩形硬纸板四角剪去正方形, 虚线为折线, 标出 (第8题))
 
-9. 如图, 在 $\mathrm{Rt}\triangle ABC$ 中, $\angle ACB=90^{\circ}$, $CD\perp AB$ 于点 $D$, $\angle ACD=3\angle BCD$, $E$ 是斜边 $AB$ 的中点, $\angle ECD$ 是多少度?
+9. 如图, 在 $\mathrm{Rt}\triangle{}ABC$ 中, $\angle{}ACB=90^{\circ}$, $CD\perp{}AB$ 于点 $D$, $\angle{}ACD=3\angle{}BCD$, $E$ 是斜边 $AB$ 的中点, $\angle{}ECD$ 是多少度?
 (图: 直角三角形 ABC, CD 为斜边上的高, E 为 AB 中点, 标出 (第9题))
 
-10. 如图, 四边形 $ABCD$ 是菱形, 点 $M$, $N$ 分别在 $AB$, $AD$ 上, 且 $BM=DN$, $MG\parallel AD$, $NF\parallel AB$; 点 $F$, $G$ 分别在 $BC$, $CD$ 上, $MG$ 与 $NF$ 相交于点 $E$. 求证: 四边形 $AMEN$, $EFCG$ 都是菱形.
+10. 如图, 四边形 $ABCD$ 是菱形, 点 $M$, $N$ 分别在 $AB$, $AD$ 上, 且 $BM=DN$, $MG\parallel{}AD$, $NF\parallel{}AB$; 点 $F$, $G$ 分别在 $BC$, $CD$ 上, $MG$ 与 $NF$ 相交于点 $E$. 求证: 四边形 $AMEN$, $EFCG$ 都是菱形.
 (图: 菱形 ABCD, M, N 在 AB, AD 上, 平行线构成四边形 AMEN 与 EFCG, 标出 (第10题))
