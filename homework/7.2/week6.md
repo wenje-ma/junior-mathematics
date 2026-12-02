@@ -16,7 +16,7 @@ $$\sqrt[3]{-8},\sqrt{17},-\frac{\sqrt{2}}{3},\sqrt{3}-1.7,1.4-\sqrt{2}.$$
 (1) $\sqrt{5}-\sqrt{3}+0.145$; (2) $\sqrt{6}-\pi-\sqrt{2}$.
 
 5. 计算:
-(1) $3\sqrt{2}+2\sqrt{2}$; (2) $\sqrt{3}-|-\sqrt{3}|$.
+(1) $3\sqrt{2}+2\sqrt{2}$; (2) $\sqrt{3}-\left|-\sqrt{3}\right|$.
 
 综合运用
 

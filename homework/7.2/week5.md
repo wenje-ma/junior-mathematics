@@ -68,10 +68,10 @@ $$\sqrt{2},-1.5,\sqrt{5},\pi,3.$$
 $$2.5,-\sqrt{7},-\frac{\pi}{2},\sqrt{3}-2,0.$$
 
 3. 求下列各式中的实数 $x$:
-(1) $|x|=\frac{2}{3}$; (2) $|x|=0$; (3) $|x|=\sqrt{10}$; (4) $|x|=\pi$.
+(1) $\left|x\right|=\frac{2}{3}$; (2) $\left|x\right|=0$; (3) $\left|x\right|=\sqrt{10}$; (4) $\left|x\right|=\pi$.
 
 4. 计算:
-(1) $2\sqrt{2}-3\sqrt{2}$; (2) $|\sqrt{2}-\sqrt{3}|+2\sqrt{2}$.
+(1) $2\sqrt{2}-3\sqrt{2}$; (2) $\left|\sqrt{2}-\sqrt{3}\right|+2\sqrt{2}$.
 
 ## 习题 6.3 | 6.3 实数
 
