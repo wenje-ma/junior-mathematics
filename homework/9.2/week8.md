@@ -7,7 +7,7 @@
 (2) $3\tan30^\circ-\tan45^\circ+2\sin60^\circ$;
 (3) $(\cos^{2}30^\circ+\sin^{2}30^\circ)\times\tan60^\circ$.
 
-2. 在 $\mathrm{Rt}\triangle{}ABC$ 中, $\angle{}C=90^\circ$, $BC=\sqrt{7}$, $AC=\sqrt{21}$, 求 $\angle{}A$, $\angle{}B$ 的度数.
+2. 在 $\rm{Rt}\triangle{}ABC$ 中, $\angle{}C=90^\circ$, $BC=\sqrt{7}$, $AC=\sqrt{21}$, 求 $\angle{}A$, $\angle{}B$ 的度数.
 
 ## 练习 | 28.1 锐角三角函数
 
@@ -29,13 +29,13 @@ $\sin15^\circ32'$, $\cos74^\circ28'$;
 1. 分别求出图中 $\angle{}A$, $\angle{}B$ 的正弦值、余弦值和正切值.
 (图: 三个直角三角形, 边长分别标 2, 6; 6, $\sqrt{2}$; $\sqrt{6}$, $\sqrt{2}$ (第1题))
 
-2. 在 $\mathrm{Rt}\triangle{}ABC$ 中, $\angle{}C=90^\circ$. 当 $\angle{}A$ 确定时, 它的正弦值是否随之确定? 余弦值呢? 正切值呢? 为什么?
+2. 在 $\rm{Rt}\triangle{}ABC$ 中, $\angle{}C=90^\circ$. 当 $\angle{}A$ 确定时, 它的正弦值是否随之确定? 余弦值呢? 正切值呢? 为什么?
 
 3. 求下列各式的值:
-(1) $\sin45^\circ+\dfrac{\sqrt{2}}{2}$;
+(1) $\sin45^\circ+\df{\sqrt{2}}{2}$;
 (2) $\sin45^\circ\cos60^\circ-\cos45^\circ$;
 (3) $\cos^{2}45^\circ+\tan60^\circ\cos30^\circ$;
-(4) $\dfrac{1-\cos30^\circ}{\sin60^\circ}+\tan30^\circ$.
+(4) $\df{1-\cos30^\circ}{\sin60^\circ}+\tan30^\circ$.
 
 4. 用计算器求图中 $\angle{}A$ 的正弦值、余弦值和正切值.
 (图: 三个直角三角形, 边长分别标 1.7, 2.4; 1.5, 2; 2.6, 2.2 (第4题))
@@ -47,6 +47,6 @@ $\sin15^\circ32'$, $\cos74^\circ28'$;
 
 综合运用
 
-6. 如图, 在 $\mathrm{Rt}\triangle{}ABC$ 中, $CD$ 是斜边 $AB$ 上的高, $\angle{}A\neq45^\circ$, 则下列比值中不等于 $\sin{}A$ 的是 ( ).
-(A) $\dfrac{CD}{AC}$  (B) $\dfrac{BD}{CB}$  (C) $\dfrac{CB}{AB}$  (D) $\dfrac{CD}{CB}$
-(图: $\mathrm{Rt}\triangle{}ABC$ 及斜边上的高 $CD$ (第6题))
+6. 如图, 在 $\rm{Rt}\triangle{}ABC$ 中, $CD$ 是斜边 $AB$ 上的高, $\angle{}A\neq45^\circ$, 则下列比值中不等于 $\sin{}A$ 的是 ( ).
+(A) $\df{CD}{AC}$  (B) $\df{BD}{CB}$  (C) $\df{CB}{AB}$  (D) $\df{CD}{CB}$
+(图: $\rm{Rt}\triangle{}ABC$ 及斜边上的高 $CD$ (第6题))
