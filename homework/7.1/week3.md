@@ -9,40 +9,40 @@
 
 计算:
 (1) $1-4+3-0.5$; (2) $-2.4+3.5-4.6+3.5$;
-(3) $\left(-7\right)-\left(+5\right)+\left(-4\right)-\left(-10\right)$; (4) $\frac{3}{4}-\frac{7}{2}+\left(-\frac{1}{6}\right)-\left(-\frac{2}{3}\right)-1$.
+(3) $(-7)-(+5)+(-4)-(-10)$; (4) $\frac{3}{4}-\frac{7}{2}+(-\frac{1}{6})-(-\frac{2}{3})-1$.
 
 ## 习题 1.3 | 1.3 有理数的加减法
 
 复习巩固
 
 1. 计算:
-(1) $\left(-10\right)+\left(+6\right)$; (2) $\left(+12\right)+\left(-4\right)$; (3) $\left(-5\right)+\left(-7\right)$;
-(4) $\left(+6\right)+\left(-9\right)$; (5) $\left(-0.9\right)+\left(-2.7\right)$; (6) $\frac{2}{5}+\left(-\frac{3}{5}\right)$;
-(7) $\left(-\frac{1}{3}\right)+\frac{2}{5}$; (8) $\left(-3\frac{1}{4}\right)+\left(-1\frac{1}{12}\right)$.
+(1) $(-10)+(+6)$; (2) $(+12)+(-4)$; (3) $(-5)+(-7)$;
+(4) $(+6)+(-9)$; (5) $(-0.9)+(-2.7)$; (6) $\frac{2}{5}+(-\frac{3}{5})$;
+(7) $(-\frac{1}{3})+\frac{2}{5}$; (8) $(-3\frac{1}{4})+(-1\frac{1}{12})$.
 
 2. 计算:
-(1) $\left(-8\right)+10+2+\left(-1\right)$;
-(2) $5+\left(-6\right)+3+9+\left(-4\right)+\left(-7\right)$;
-(3) $\left(-0.8\right)+1.2+\left(-0.7\right)+\left(-2.1\right)+0.8+3.5$;
-(4) $\frac{1}{2}+\left(-\frac{2}{3}\right)+\frac{4}{5}+\left(-\frac{1}{2}\right)+\left(-\frac{1}{3}\right)$.
+(1) $(-8)+10+2+(-1)$;
+(2) $5+(-6)+3+9+(-4)+(-7)$;
+(3) $(-0.8)+1.2+(-0.7)+(-2.1)+0.8+3.5$;
+(4) $\frac{1}{2}+(-\frac{2}{3})+\frac{4}{5}+(-\frac{1}{2})+(-\frac{1}{3})$.
 
 3. 计算:
-(1) $\left(-8\right)-8$; (2) $\left(-8\right)-\left(-8\right)$; (3) $8-\left(-8\right)$;
-(4) $8-8$; (5) $0-6$; (6) $0-\left(-6\right)$;
-(7) $16-47$; (8) $28-\left(-74\right)$; (9) $\left(-3.8\right)-\left(+7\right)$;
-(10) $\left(-5.9\right)-\left(-6.1\right)$.
+(1) $(-8)-8$; (2) $(-8)-(-8)$; (3) $8-(-8)$;
+(4) $8-8$; (5) $0-6$; (6) $0-(-6)$;
+(7) $16-47$; (8) $28-(-74)$; (9) $(-3.8)-(+7)$;
+(10) $(-5.9)-(-6.1)$.
 
 4. 计算:
-(1) $\left(+\frac{2}{5}\right)-\left(-\frac{3}{5}\right)$; (2) $\left(-\frac{2}{5}\right)-\left(-\frac{3}{5}\right)$;
-(3) $\frac{1}{2}-\frac{1}{3}$; (4) $\left(-\frac{1}{2}\right)-\frac{1}{3}$;
-(5) $-\frac{2}{3}-\left(-\frac{1}{6}\right)$; (6) $0-\left(-\frac{3}{4}\right)$;
-(7) $\left(-2\right)-\left(+\frac{2}{3}\right)$; (8) $\left(-16\frac{3}{4}\right)-\left(-10\frac{1}{4}\right)-\left(+1\frac{1}{2}\right)$.
+(1) $(+\frac{2}{5})-(-\frac{3}{5})$; (2) $(-\frac{2}{5})-(-\frac{3}{5})$;
+(3) $\frac{1}{2}-\frac{1}{3}$; (4) $(-\frac{1}{2})-\frac{1}{3}$;
+(5) $-\frac{2}{3}-(-\frac{1}{6})$; (6) $0-(-\frac{3}{4})$;
+(7) $(-2)-(+\frac{2}{3})$; (8) $(-16\frac{3}{4})-(-10\frac{1}{4})-(+1\frac{1}{2})$.
 
 5. 计算:
 (1) $-4.2+5.7-8.4+10$; (2) $-\frac{1}{4}+\frac{5}{6}+\frac{2}{3}-\frac{1}{2}$;
-(3) $12-\left(-18\right)+\left(-7\right)-15$; (4) $4.7-\left(-8.9\right)-7.5+\left(-6\right)$;
-(5) $\left(-4\frac{7}{8}\right)-\left(-5\frac{1}{2}\right)+\left(-4\frac{1}{4}\right)-\left(+3\frac{1}{8}\right)$;
-(6) $\left(-\frac{2}{3}\right)+\left|0-5\frac{1}{6}\right|+\left|-4\frac{5}{6}\right|+\left(-9\frac{1}{3}\right)$.
+(3) $12-(-18)+(-7)-15$; (4) $4.7-(-8.9)-7.5+(-6)$;
+(5) $(-4\frac{7}{8})-(-5\frac{1}{2})+(-4\frac{1}{4})-(+3\frac{1}{8})$;
+(6) $(-\frac{2}{3})+|0-5\frac{1}{6}|+|-4\frac{5}{6}|+(-9\frac{1}{3})$.
 
 综合运用
 
@@ -73,16 +73,16 @@ $$1.5,-3,2,-0.5,1,-2,-2,-2.5.$$
 
 11. 填空:
 (1) ____$+11=27$; (2) $7+$____$=4$;
-(3) $\left(-9\right)+$____$=9$; (4) $12+$____$=0$;
-(5) $\left(-8\right)+$____$=-15$; (6) ____$+\left(-13\right)=-6$.
+(3) $(-9)+$____$=9$; (4) $12+$____$=0$;
+(5) $(-8)+$____$=-15$; (6) ____$+(-13)=-6$.
 
 12. 计算下列各式的值:
-$\left(-2\right)+\left(-2\right)$,
-$\left(-2\right)+\left(-2\right)+\left(-2\right)$,
-$\left(-2\right)+\left(-2\right)+\left(-2\right)+\left(-2\right)$,
-$\left(-2\right)+\left(-2\right)+\left(-2\right)+\left(-2\right)+\left(-2\right)$.
+$(-2)+(-2)$,
+$(-2)+(-2)+(-2)$,
+$(-2)+(-2)+(-2)+(-2)$,
+$(-2)+(-2)+(-2)+(-2)+(-2)$.
 猜想下列各式的值:
-$\left(-2\right)\times2$, $\left(-2\right)\times3$, $\left(-2\right)\times4$, $\left(-2\right)\times5$.
+$(-2)\times2$, $(-2)\times3$, $(-2)\times4$, $(-2)\times5$.
 你能进一步猜出负数乘正数的法则吗?
 
 13. 一种股票第一天的最高价比开盘价高 $0.3$ 元, 最低价比开盘价低 $0.2$ 元; 第二天的最高价比开盘价高 $0.2$ 元, 最低价比开盘价低 $0.1$ 元; 第三天的最高价等于开盘价, 最低价比开盘价低 $0.13$ 元. 计算每天最高价与最低价的差, 以及这些差的平均值.
@@ -90,8 +90,8 @@ $\left(-2\right)\times2$, $\left(-2\right)\times3$, $\left(-2\right)\times4$, $\
 ## 练习 | 1.4 有理数的乘除法
 
 1. 计算:
-(1) $6\times\left(-9\right)$; (2) $\left(-4\right)\times6$; (3) $\left(-6\right)\times\left(-1\right)$;
-(4) $\left(-6\right)\times0$; (5) $\frac{2}{3}\times\left(-\frac{9}{4}\right)$; (6) $\left(-\frac{1}{3}\right)\times\frac{1}{4}$.
+(1) $6\times(-9)$; (2) $(-4)\times6$; (3) $(-6)\times(-1)$;
+(4) $(-6)\times0$; (5) $\frac{2}{3}\times(-\frac{9}{4})$; (6) $(-\frac{1}{3})\times\frac{1}{4}$.
 
 2. 商店降价销售某种商品, 每件降 $5$ 元, 售出 $60$ 件后, 与按原价销售同样数量的商品相比, 销售额有什么变化?
 
@@ -102,25 +102,25 @@ $$1,-1,\frac{1}{3},-\frac{1}{3},5,-5,\frac{2}{3},-\frac{2}{3}.$$
 ## 练习 | 1.4 有理数的乘除法
 
 1. 口算:
-(1) $\left(-2\right)\times3\times4\times\left(-1\right)$; (2) $\left(-5\right)\times\left(-3\right)\times4\times\left(-2\right)$;
-(3) $\left(-2\right)\times\left(-2\right)\times\left(-2\right)\times\left(-2\right)$; (4) $\left(-3\right)\times\left(-3\right)\times\left(-3\right)\times\left(-3\right)$.
+(1) $(-2)\times3\times4\times(-1)$; (2) $(-5)\times(-3)\times4\times(-2)$;
+(3) $(-2)\times(-2)\times(-2)\times(-2)$; (4) $(-3)\times(-3)\times(-3)\times(-3)$.
 
 2. 计算:
-(1) $\left(-5\right)\times8\times\left(-7\right)\times\left(-0.25\right)$;
-(2) $\left(-\frac{5}{12}\right)\times\frac{8}{15}\times\frac{1}{2}\times\left(-\frac{2}{3}\right)$;
-(3) $\left(-1\right)\times\left(-\frac{5}{4}\right)\times\frac{8}{15}\times\frac{3}{2}\times\left(-\frac{2}{3}\right)\times0\times\left(-1\right)$.
+(1) $(-5)\times8\times(-7)\times(-0.25)$;
+(2) $(-\frac{5}{12})\times\frac{8}{15}\times\frac{1}{2}\times(-\frac{2}{3})$;
+(3) $(-1)\times(-\frac{5}{4})\times\frac{8}{15}\times\frac{3}{2}\times(-\frac{2}{3})\times0\times(-1)$.
 
 ## 练习 | 1.4 有理数的乘除法
 
 计算:
-(1) $\left(-85\right)\times\left(-25\right)\times\left(-4\right)$; (2) $\left(\frac{9}{10}-\frac{1}{15}\right)\times30$;
-(3) $\left(-\frac{7}{8}\right)\times15\times\left(-1\frac{1}{7}\right)$; (4) $\left(-\frac{6}{5}\right)\times\left(-\frac{2}{3}\right)+\left(-\frac{6}{5}\right)\times\left(+\frac{17}{3}\right)$.
+(1) $(-85)\times(-25)\times(-4)$; (2) $(\frac{9}{10}-\frac{1}{15})\times30$;
+(3) $(-\frac{7}{8})\times15\times(-1\frac{1}{7})$; (4) $(-\frac{6}{5})\times(-\frac{2}{3})+(-\frac{6}{5})\times(+\frac{17}{3})$.
 
 ## 练习 | 1.4 有理数的乘除法
 
 计算:
-(1) $\left(-18\right)\div6$; (2) $\left(-63\right)\div\left(-7\right)$; (3) $1\div\left(-9\right)$;
-(4) $0\div\left(-8\right)$; (5) $\left(-6.5\right)\div0.13$; (6) $\left(-\frac{6}{5}\right)\div\left(-\frac{2}{5}\right)$.
+(1) $(-18)\div6$; (2) $(-63)\div(-7)$; (3) $1\div(-9)$;
+(4) $0\div(-8)$; (5) $(-6.5)\div0.13$; (6) $(-\frac{6}{5})\div(-\frac{2}{5})$.
 
 ## 练习 | 1.4 有理数的乘除法
 

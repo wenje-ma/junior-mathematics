@@ -18,7 +18,7 @@
 
 拓广探索
 
-10. 求不等式 $5x-1>3\left(x+1\right)$ 与 $\frac{1}{2}x-1<7-\frac{3}{2}x$ 的解集的公共部分.
+10. 求不等式 $5x-1>3(x+1)$ 与 $\frac{1}{2}x-1<7-\frac{3}{2}x$ 的解集的公共部分.
 
 ## 练习 | 9.3 一元一次不等式组
 
@@ -38,14 +38,14 @@
 
 2. 解下列不等式组:
 (1) $\begin{cases}2x-1>0,\\x+1\leqslant3;\end{cases}$ (2) $\begin{cases}-3x-1>3,\\2x+1>3;\end{cases}$
-(3) $\begin{cases}3\left(x-1\right)+13>5x-2\left(5-x\right),\\5-\left(2x+1\right)<3-6x;\end{cases}$ (4) $\begin{cases}x-3\left(x-2\right)\geqslant4,\\\frac{1+2x}{3}>x-1;\end{cases}$
-(5) $\begin{cases}x-3\left(x-2\right)\geqslant4,\\\frac{2x-1}{5}>\frac{x+1}{2};\end{cases}$ (6) $\begin{cases}\frac{1}{2}\left(x+4\right)<2,\\\frac{x+2}{2}>\frac{x+3}{3}.\end{cases}$
+(3) $\begin{cases}3(x-1)+13>5x-2(5-x),\\5-(2x+1)<3-6x;\end{cases}$ (4) $\begin{cases}x-3(x-2)\geqslant4,\\\frac{1+2x}{3}>x-1;\end{cases}$
+(5) $\begin{cases}x-3(x-2)\geqslant4,\\\frac{2x-1}{5}>\frac{x+1}{2};\end{cases}$ (6) $\begin{cases}\frac{1}{2}(x+4)<2,\\\frac{x+2}{2}>\frac{x+3}{3}.\end{cases}$
 
 综合运用
 
 3. $x$ 取哪些整数值时, 不等式
 
-$$4\left(x-0.3\right)<0.5x+5.8$$
+$$4(x-0.3)<0.5x+5.8$$
 
 与
 
@@ -57,7 +57,7 @@ $$3+x>\frac{1}{2}x+1$$
 
 拓广探索
 
-5. 你能求三个不等式 $5x-1>3\left(x+1\right)$, $\frac{1}{2}x-1>3-\frac{3}{2}x$, $x-1<3x+1$ 的解集的公共部分吗?
+5. 你能求三个不等式 $5x-1>3(x+1)$, $\frac{1}{2}x-1>3-\frac{3}{2}x$, $x-1<3x+1$ 的解集的公共部分吗?
 
 6. 把一些书分给几名同学, 如果每人分 3 本, 那么余 8 本; 如果前面的每名同学分 5 本, 那么最后一人就分不到 3 本. 这些书有多少本? 共有多少人?
 

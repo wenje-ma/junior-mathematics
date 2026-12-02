@@ -12,7 +12,7 @@
 复习巩固
 
 1. 计算:
-(1) $\sqrt{24}\times\sqrt{27}$; (2) $\sqrt{6}\times\left(-\sqrt{15}\right)$;
+(1) $\sqrt{24}\times\sqrt{27}$; (2) $\sqrt{6}\times(-\sqrt{15})$;
 (3) $\sqrt{18}\times\sqrt{20}\times\sqrt{75}$; (4) $\sqrt{3^{2}}\times4^{3}\times5$.
 
 2. 计算:
@@ -69,8 +69,8 @@ $\sqrt{99\cdots9\times99\cdots9+199\cdots9}=$____ (其中 $9$ 各有 $n$ 个).
 2. 计算:
 (1) $2\sqrt{7}-6\sqrt{7}$;
 (2) $\sqrt{80}-\sqrt{20}+\sqrt{5}$;
-(3) $\sqrt{18}+\left(\sqrt{98}-\sqrt{27}\right)$;
-(4) $\left(\sqrt{24}+\sqrt{0.5}\right)-\left(\sqrt{\frac{1}{8}}-\sqrt{6}\right)$.
+(3) $\sqrt{18}+(\sqrt{98}-\sqrt{27})$;
+(4) $(\sqrt{24}+\sqrt{0.5})-(\sqrt{\frac{1}{8}}-\sqrt{6})$.
 
 3. 如图, 两个圆的圆心相同, 它们的面积分别是 $12.56$ 和 $25.12$, 求圆环的宽度 $d$ ($\pi$ 取 $3.14$, 结果保留小数点后两位).
 (图: 两个同心圆, 圆环宽度标为 $d$, 圆心为 O)

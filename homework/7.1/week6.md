@@ -71,22 +71,22 @@ $$\text{L~dp~d~vwxghqw}\longrightarrow\text{I~am~a~student.}$$
 ## 练习 | 2.2 整式的加减
 
 1. 化简:
-(1) $12\left(x-0.5\right)$; (2) $-5\left(1-\frac{1}{5}x\right)$;
-(3) $-5a+\left(3a-2\right)-\left(3a-7\right)$; (4) $\frac{1}{3}\left(9y-3\right)+2\left(y+1\right)$.
+(1) $12(x-0.5)$; (2) $-5(1-\frac{1}{5}x)$;
+(3) $-5a+(3a-2)-(3a-7)$; (4) $\frac{1}{3}(9y-3)+2(y+1)$.
 
 2. 飞机的无风航速为 $a\,\mathrm{km/h}$, 风速为 $20\,\mathrm{km/h}$. 飞机顺风飞行 $4\,\mathrm{h}$ 的行程是多少? 飞机逆风飞行 $3\,\mathrm{h}$ 的行程是多少? 两个行程相差多少?
 
 ## 练习 | 2.2 整式的加减
 
 1. 计算:
-(1) $3xy-4xy-\left(-2xy\right)$; (2) $-\frac{1}{3}ab-\frac{1}{4}a^2+\frac{1}{3}a^2-\left(-\frac{2}{3}ab\right)$.
+(1) $3xy-4xy-(-2xy)$; (2) $-\frac{1}{3}ab-\frac{1}{4}a^2+\frac{1}{3}a^2-(-\frac{2}{3}ab)$.
 
 2. 计算:
-(1) $\left(-x+2x^2+5\right)+\left(4x^2-3-6x\right)$; (2) $\left(3a^2-ab+7\right)-\left(-4a^2+2ab+7\right)$.
+(1) $(-x+2x^2+5)+(4x^2-3-6x)$; (2) $(3a^2-ab+7)-(-4a^2+2ab+7)$.
 
 3. 先化简下式, 再求值:
 
-$$5\left(3a^2b-ab^2\right)-\left(ab^2+3a^2b\right),$$
+$$5(3a^2b-ab^2)-(ab^2+3a^2b),$$
 
 其中 $a=\frac{1}{2}$, $b=\frac{1}{3}$.
 
@@ -99,16 +99,16 @@ $$5\left(3a^2b-ab^2\right)-\left(ab^2+3a^2b\right),$$
 (3) $-b+0.6b-2.6b$; (4) $m-n^2+m-n^2$.
 
 2. 计算:
-(1) $2\left(4x-0.5\right)$; (2) $-3\left(1-\frac{1}{6}x\right)$;
-(3) $-x+\left(2x-2\right)-\left(3x+5\right)$; (4) $3a^2+a^2-\left(2a^2-2a\right)+\left(3a-a^2\right)$.
+(1) $2(4x-0.5)$; (2) $-3(1-\frac{1}{6}x)$;
+(3) $-x+(2x-2)-(3x+5)$; (4) $3a^2+a^2-(2a^2-2a)+(3a-a^2)$.
 
 3. 计算:
-(1) $\left(5a+4c+7b\right)+\left(5c-3b-6a\right)$; (2) $\left(8xy-x^2+y^2\right)-\left(x^2-y^2+8xy\right)$;
-(3) $\left(2x^2-\frac{1}{2}+3x\right)-4\left(x-x^2+\frac{1}{2}\right)$; (4) $3x^2-\left[7x-\left(4x-3\right)-2x^2\right]$.
+(1) $(5a+4c+7b)+(5c-3b-6a)$; (2) $(8xy-x^2+y^2)-(x^2-y^2+8xy)$;
+(3) $(2x^2-\frac{1}{2}+3x)-4(x-x^2+\frac{1}{2})$; (4) $3x^2-[7x-(4x-3)-2x^2]$.
 
 4. 先化简下式, 再求值:
 
-$$\left(-x^2+5+4x\right)+\left(5x-4+2x^2\right),$$
+$$(-x^2+5+4x)+(5x-4+2x^2),$$
 
 其中 $x=-2$.
 

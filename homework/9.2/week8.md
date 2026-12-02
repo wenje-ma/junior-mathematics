@@ -5,7 +5,7 @@
 1. 求下列各式的值:
 (1) $1-2\sin30^\circ\cos30^\circ$;
 (2) $3\tan30^\circ-\tan45^\circ+2\sin60^\circ$;
-(3) $\left(\cos^{2}30^\circ+\sin^{2}30^\circ\right)\times\tan60^\circ$.
+(3) $(\cos^{2}30^\circ+\sin^{2}30^\circ)\times\tan60^\circ$.
 
 2. 在 $\mathrm{Rt}\triangle{}ABC$ 中, $\angle{}C=90^\circ$, $BC=\sqrt{7}$, $AC=\sqrt{21}$, 求 $\angle{}A$, $\angle{}B$ 的度数.
 

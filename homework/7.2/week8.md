@@ -63,11 +63,11 @@ $$\begin{cases}3x+4y=5,\\-7x+9y=-\frac{5}{2}\end{cases}$$
 
 1. 把下列方程改写成用含 $x$ 的式子表示 $y$ 的形式:
 (1) $\frac{3}{2}x+2y=1$; (2) $\frac{1}{4}x+\frac{7}{4}y=2$;
-(3) $5x-3y=x+2y$; (4) $2\left(3y-3\right)=6x+4$.
+(3) $5x-3y=x+2y$; (4) $2(3y-3)=6x+4$.
 
 2. 用代入法解下列方程组:
 (1) $\begin{cases}y=x+3,\\7x+5y=9;\end{cases}$ (2) $\begin{cases}3s-t=5,\\5s+2t=15;\end{cases}$
-(3) $\begin{cases}4x+y=15,\\3x-2y=3;\end{cases}$ (4) $\begin{cases}4\left(x+2\right)+5y=1,\\2x+3\left(y+2\right)=3.\end{cases}$
+(3) $\begin{cases}4x+y=15,\\3x-2y=3;\end{cases}$ (4) $\begin{cases}4(x+2)+5y=1,\\2x+3(y+2)=3.\end{cases}$
 
 3. 用加减法解下列方程组:
 (1) $\begin{cases}3u+2t=7,\\6u-2t=11;\end{cases}$ (2) $\begin{cases}2a+b=3,\\3a+b=4;\end{cases}$
@@ -78,7 +78,7 @@ $$\begin{cases}3x+4y=5,\\-7x+9y=-\frac{5}{2}\end{cases}$$
 综合运用
 
 5. 解下列方程组;
-(1) $\begin{cases}3\left(x-1\right)=y+5,\\5\left(y-1\right)=3\left(x+5\right);\end{cases}$ (2) $\begin{cases}\frac{2u}{3}+\frac{3v}{4}=\frac{1}{2},\\\frac{4u}{5}+\frac{5v}{6}=\frac{7}{15}.\end{cases}$
+(1) $\begin{cases}3(x-1)=y+5,\\5(y-1)=3(x+5);\end{cases}$ (2) $\begin{cases}\frac{2u}{3}+\frac{3v}{4}=\frac{1}{2},\\\frac{4u}{5}+\frac{5v}{6}=\frac{7}{15}.\end{cases}$
 
 6. 顺风旅行社组织 200 人到花果岭和云水洞旅游, 到花果岭的人数比到云水洞的人数的 2 倍少 1, 到两地旅游的人数各是多少?
 

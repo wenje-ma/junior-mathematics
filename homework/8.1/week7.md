@@ -35,26 +35,26 @@
 ## 练习 | 14.1.1 同底数幂的乘法
 
 计算:
-(1) $b^{5}\cdot{}b$; (2) $\left(-\frac{1}{2}\right)\times\left(-\frac{1}{2}\right)^{2}\times\left(-\frac{1}{2}\right)^{3}$;
+(1) $b^{5}\cdot{}b$; (2) $(-\frac{1}{2})\times(-\frac{1}{2})^{2}\times(-\frac{1}{2})^{3}$;
 (3) $a^{2}\cdot{}a^{6}$; (4) $y^{2n}\cdot{}y^{n+1}$.
 
 ## 练习 | 14.1.2 幂的乘方
 
 计算:
-(1) $\left(10^{3}\right)^{3}$; (2) $\left(x^{3}\right)^{2}$;
-(3) $-\left(x^{m}\right)^{5}$; (4) $\left(a^{2}\right)^{3}\cdot{}a^{5}$.
+(1) $(10^{3})^{3}$; (2) $(x^{3})^{2}$;
+(3) $-(x^{m})^{5}$; (4) $(a^{2})^{3}\cdot{}a^{5}$.
 
 ## 练习 | 14.1.3 积的乘方
 
 计算:
-(1) $\left(ab\right)^{4}$; (2) $\left(-\frac{1}{2}xy\right)^{3}$;
-(3) $\left(-3\times10^{2}\right)^{3}$; (4) $\left(2ab^{2}\right)^{3}$.
+(1) $(ab)^{4}$; (2) $(-\frac{1}{2}xy)^{3}$;
+(3) $(-3\times10^{2})^{3}$; (4) $(2ab^{2})^{3}$.
 
 ## 练习 | 14.1.4 整式的乘法
 
 1. 计算:
-(1) $3x^{2}\cdot5x^{3}$; (2) $4y\cdot\left(-2xy^{2}\right)$;
-(3) $\left(-3x\right)^{2}\cdot4x^{2}$; (4) $\left(-2a\right)^{3}\left(-3a\right)^{2}$.
+(1) $3x^{2}\cdot5x^{3}$; (2) $4y\cdot(-2xy^{2})$;
+(3) $(-3x)^{2}\cdot4x^{2}$; (4) $(-2a)^{3}(-3a)^{2}$.
 
 2. 下面的计算对不对? 如果不对, 应当怎样改正?
 (1) $3a^{3}\cdot2a^{2}=6a^{6}$; (2) $2x^{2}\cdot3x^{2}=6x^{4}$;
@@ -63,33 +63,33 @@
 ## 练习 | 14.1.4 整式的乘法
 
 1. 计算:
-(1) $3a\left(5a-2b\right)$; (2) $\left(x-3y\right)\left(-6x\right)$.
+(1) $3a(5a-2b)$; (2) $(x-3y)(-6x)$.
 
-2. 化简 $x\left(x-1\right)+2x\left(x+1\right)-3x\left(2x-5\right)$.
+2. 化简 $x(x-1)+2x(x+1)-3x(2x-5)$.
 
 ## 练习 | 14.1.4 整式的乘法
 
 1. 计算:
-(1) $\left(2x+1\right)\left(x+3\right)$; (2) $\left(m+2n\right)\left(3n-m\right)$;
-(3) $\left(a-1\right)^{2}$; (4) $\left(a+3b\right)\left(a-3b\right)$;
-(5) $\left(2x^{2}-1\right)\left(x-4\right)$; (6) $\left(x^{2}+2x+3\right)\left(2x-5\right)$.
+(1) $(2x+1)(x+3)$; (2) $(m+2n)(3n-m)$;
+(3) $(a-1)^{2}$; (4) $(a+3b)(a-3b)$;
+(5) $(2x^{2}-1)(x-4)$; (6) $(x^{2}+2x+3)(2x-5)$.
 
 2. 计算:
-(1) $\left(x+2\right)\left(x+3\right)$; (2) $\left(x-4\right)\left(x+1\right)$;
-(3) $\left(y+4\right)\left(y-2\right)$; (4) $\left(y-5\right)\left(y-3\right)$.
+(1) $(x+2)(x+3)$; (2) $(x-4)(x+1)$;
+(3) $(y+4)(y-2)$; (4) $(y-5)(y-3)$.
 由上面计算的结果找规律, 观察右图, 填空:
-$\left(x+p\right)\left(x+q\right)=\left(\quad\right)^{2}+\left(\quad\right)x+\left(\quad\right)$.
+$(x+p)(x+q)=(\quad)^{2}+(\quad)x+(\quad)$.
 (图: 一个矩形分成四块, 左上 $x^{2}$, 右上 $qx$, 左下 $px$, 右下 $pq$, 边长标注 $x$, $p$, $x$, $q$)
 
 ## 练习 | 14.1.4 整式的乘法
 
 1. 计算:
 (1) $x^{7}\div{}x^{5}$; (2) $m^{8}\div{}m^{8}$;
-(3) $\left(-a\right)^{10}\div\left(-a\right)^{7}$; (4) $\left(xy\right)^{5}\div\left(xy\right)^{3}$.
+(3) $(-a)^{10}\div(-a)^{7}$; (4) $(xy)^{5}\div(xy)^{3}$.
 
 2. 计算:
-(1) $10ab^{3}\div\left(-5ab\right)$; (2) $-8a^{2}b^{3}\div6ab^{2}$;
-(3) $-21x^{2}y^{4}\div\left(-3x^{2}y^{3}\right)$; (4) $\left(6\times10^{8}\right)\div\left(3\times10^{5}\right)$.
+(1) $10ab^{3}\div(-5ab)$; (2) $-8a^{2}b^{3}\div6ab^{2}$;
+(3) $-21x^{2}y^{4}\div(-3x^{2}y^{3})$; (4) $(6\times10^{8})\div(3\times10^{5})$.
 
 3. 计算:
-(1) $\left(6ab+5a\right)\div{}a$; (2) $\left(15x^{2}y-10xy^{2}\right)\div5xy$.
+(1) $(6ab+5a)\div{}a$; (2) $(15x^{2}y-10xy^{2})\div5xy$.

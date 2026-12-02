@@ -3,7 +3,7 @@
 ## 习题 15.2 | 15.2 分式的运算
 
 9. 计算:
-(1) $\left(2\times10^{-3}\right)\times\left(5\times10^{-3}\right)$; (2) $\left(3\times10^{-5}\right)^{2}\div\left(3\times10^{-1}\right)^{2}$.
+(1) $(2\times10^{-3})\times(5\times10^{-3})$; (2) $(3\times10^{-5})^{2}\div(3\times10^{-1})^{2}$.
 
 综合运用
 
@@ -20,7 +20,7 @@
 拓广探索
 
 15. 计算下列两式, 探索其中的共同规律:
-(1) $\frac{p}{mn}+\frac{m}{np}+\frac{n}{pm}$; (2) $\frac{c-a}{\left(a-b\right)\left(b-c\right)}+\frac{a-b}{\left(b-c\right)\left(c-a\right)}+\frac{b-c}{\left(c-a\right)\left(a-b\right)}$.
+(1) $\frac{p}{mn}+\frac{m}{np}+\frac{n}{pm}$; (2) $\frac{c-a}{(a-b)(b-c)}+\frac{a-b}{(b-c)(c-a)}+\frac{b-c}{(c-a)(a-b)}$.
 
 16. 一个无盖长方体盒子的容积是 $V$.
 (1) 如果盒子底面是边长为 $a$ 的正方形, 这个盒子的表面积是多少?

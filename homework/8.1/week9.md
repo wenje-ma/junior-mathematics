@@ -5,22 +5,22 @@
 复习巩固
 
 1. 运用平方差公式计算:
-(1) $\left(\frac{2}{3}x-y\right)\left(\frac{2}{3}x+y\right)$; (2) $\left(xy+1\right)\left(xy-1\right)$;
-(3) $\left(2a-3b\right)\left(3b+2a\right)$; (4) $\left(-2b-5\right)\left(2b-5\right)$;
+(1) $(\frac{2}{3}x-y)(\frac{2}{3}x+y)$; (2) $(xy+1)(xy-1)$;
+(3) $(2a-3b)(3b+2a)$; (4) $(-2b-5)(2b-5)$;
 (5) $2001\times1999$; (6) $998\times1002$.
 
 2. 运用完全平方公式计算:
-(1) $\left(2a+5b\right)^{2}$; (2) $\left(4x-3y\right)^{2}$; (3) $\left(-2m-1\right)^{2}$;
-(4) $\left(1.5a-\frac{2}{3}b\right)^{2}$; (5) $63^{2}$; (6) $98^{2}$.
+(1) $(2a+5b)^{2}$; (2) $(4x-3y)^{2}$; (3) $(-2m-1)^{2}$;
+(4) $(1.5a-\frac{2}{3}b)^{2}$; (5) $63^{2}$; (6) $98^{2}$.
 
 综合运用
 
 3. 运用乘法公式计算:
-(1) $\left(3x-5\right)^{2}-\left(2x+7\right)^{2}$; (2) $\left(x+y+1\right)\left(x+y-1\right)$;
-(3) $\left(2x-y-3\right)^{2}$; (4) $\left[\left(x+2\right)\left(x-2\right)\right]^{2}$.
+(1) $(3x-5)^{2}-(2x+7)^{2}$; (2) $(x+y+1)(x+y-1)$;
+(3) $(2x-y-3)^{2}$; (4) $[(x+2)(x-2)]^{2}$.
 
 4. 先化简, 再求值:
-$\left(2x+3y\right)^{2}-\left(2x+y\right)\left(2x-y\right)$, 其中 $x=\frac{1}{3}$, $y=-\frac{1}{2}$.
+$(2x+3y)^{2}-(2x+y)(2x-y)$, 其中 $x=\frac{1}{3}$, $y=-\frac{1}{2}$.
 
 5. 一个正方形的边长增加 $3\,\mathrm{cm}$, 它的面积就增加 $39\,\mathrm{cm^{2}}$, 这个正方形的边长是多少?
 
@@ -31,13 +31,13 @@ $\left(2x+3y\right)^{2}-\left(2x+y\right)\left(2x-y\right)$, 其中 $x=\frac{1}{
 
 7. 已知 $a+b=5$, $ab=3$, 求 $a^{2}+b^{2}$ 的值.
 
-8. 解不等式 $\left(2x-5\right)^{2}+\left(3x+1\right)^{2}>13\left(x^{2}-10\right)$.
+8. 解不等式 $(2x-5)^{2}+(3x+1)^{2}>13(x^{2}-10)$.
 
 9. 解方程组
 
 $$
 \begin{cases}
-\left(x+2\right)^{2}-\left(y-3\right)^{2}=\left(x+y\right)\left(x-y\right),\\
+(x+2)^{2}-(y-3)^{2}=(x+y)(x-y),\\
 x-3y=2.
 \end{cases}
 $$
@@ -47,10 +47,10 @@ $$
 1. 把下列各式分解因式:
 (1) $ax+ay$; (2) $3mx-6my$;
 (3) $8m^{2}n+2mn$; (4) $12xyz-9x^{2}y^{2}$;
-(5) $2a\left(y-z\right)-3b\left(z-y\right)$; (6) $p\left(a^{2}+b^{2}\right)-q\left(a^{2}+b^{2}\right)$.
+(5) $2a(y-z)-3b(z-y)$; (6) $p(a^{2}+b^{2})-q(a^{2}+b^{2})$.
 
 2. 先分解因式, 再求值:
-$4a^{2}\left(x+7\right)-3\left(x+7\right)$, 其中 $a=-5$, $x=3$.
+$4a^{2}(x+7)-3(x+7)$, 其中 $a=-5$, $x=3$.
 
 3. 计算 $5\times3^{4}+4\times3^{4}+9\times3^{2}$.
 
@@ -82,14 +82,14 @@ $4a^{2}\left(x+7\right)-3\left(x+7\right)$, 其中 $a=-5$, $x=3$.
 分解因式 (第 1~3 题):
 
 1. (1) $15a^{3}+10a^{2}$; (2) $12abc-3bc^{2}$;
-(3) $6p\left(p+q\right)-4q\left(p+q\right)$; (4) $m\left(a-3\right)+2\left(3-a\right)$.
+(3) $6p(p+q)-4q(p+q)$; (4) $m(a-3)+2(3-a)$.
 
 2. (1) $1-36b^{2}$; (2) $12x^{2}-3y^{2}$;
-(3) $0.49p^{2}-144$; (4) $\left(2x+y\right)^{2}-\left(x+2y\right)^{2}$.
+(3) $0.49p^{2}-144$; (4) $(2x+y)^{2}-(x+2y)^{2}$.
 
 3. (1) $1+10t+25t^{2}$; (2) $m^{2}-14m+49$;
-(3) $y^{2}+y+\frac{1}{4}$; (4) $\left(m+n\right)^{2}-4m\left(m+n\right)+4m^{2}$;
-(5) $25a^{2}-80a+64$; (6) $a^{2}+2a\left(b+c\right)+\left(b+c\right)^{2}$.
+(3) $y^{2}+y+\frac{1}{4}$; (4) $(m+n)^{2}-4m(m+n)+4m^{2}$;
+(5) $25a^{2}-80a+64$; (6) $a^{2}+2a(b+c)+(b+c)^{2}$.
 
 综合运用
 
