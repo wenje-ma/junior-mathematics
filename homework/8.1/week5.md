@@ -24,13 +24,13 @@
 3. 图中有阴影的三角形与哪些三角形成轴对称? 整个图形是轴对称图形吗? 它共有几条对称轴?
 (图: 一个四边形被两条对角线分成四个三角形, 标以 1, 2, 3, 其中三角形 3 有阴影)
 
-4. 如图, $\triangle{}ABC$ 和 $\triangle{}A'B'C'$ 关于直线 $l$ 对称, $\angle{}B=90^{\circ}$, $A'B'=6\,\rm{cm}$. 求 $\angle{}A'B'C'$ 的度数和 $AB$ 的长.
+4. 如图, $\triangle{}ABC$ 和 $\triangle{}A'B'C'$ 关于直线 $l$ 对称, $\angle{}B=90^{\circ}$, $A'B'=6\,\mathrm{cm}$. 求 $\angle{}A'B'C'$ 的度数和 $AB$ 的长.
 (图: $\triangle{}ABC$ 与 $\triangle{}A'B'C'$ 关于竖直直线 l 对称, B 在 l 的左侧, $90^{\circ}$ 角标在 B 处)
 
 5. 如图, $\triangle{}ABC$ 和 $\triangle{}A'B'C'$ 关于直线 $l$ 对称, 这两个三角形全等吗? 一般地, 如果两个三角形全等, 那么它们一定关于某条直线对称吗?
 (图: $\triangle{}ABC$ 与 $\triangle{}A'B'C'$ 关于竖直直线 l 对称)
 
-6. 如图, 在 $\triangle{}ABC$ 中, $DE$ 是 $AC$ 的垂直平分线, $AE=3\,\rm{cm}$, $\triangle{}ABD$ 的周长为 $13\,\rm{cm}$, 求 $\triangle{}ABC$ 的周长.
+6. 如图, 在 $\triangle{}ABC$ 中, $DE$ 是 $AC$ 的垂直平分线, $AE=3\,\mathrm{cm}$, $\triangle{}ABD$ 的周长为 $13\,\mathrm{cm}$, 求 $\triangle{}ABC$ 的周长.
 (图: 三角形 ABC, DE 为 AC 的垂直平分线, 点 D 在 BC 上, 点 E 在 AC 上)
 
 综合运用

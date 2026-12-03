@@ -66,9 +66,9 @@ $\therefore\angle{}B+\angle{}D=180^{\circ}$.
 (图: (1) 折线形四边形 $ABCD$, 其中 $AB\parallel{}CD$, $CB\parallel{}DE$)
 (2) 如图 (2), $\angle{}ABC=\angle{}A'B'C'$, $BD$, $B'D'$ 分别是 $\angle{}ABC$, $\angle{}A'B'C'$ 的平分线. 求证 $\angle1=\angle2$.
 证明: $\because{B}D$, $B'D'$ 分别是 $\angle{}ABC$, $\angle{}A'B'C'$ 的平分线,
-$\therefore\angle1=\fr{1}{2}\angle{}ABC$, $\angle2=$ ____ (____________________).
+$\therefore\angle1=\frac{1}{2}\angle{}ABC$, $\angle2=$ ____ (____________________).
 又 $\angle{}ABC=\angle{}A'B'C'$,
-$\therefore\fr{1}{2}\angle{}ABC=\fr{1}{2}\angle{}A'B'C'$.
+$\therefore\frac{1}{2}\angle{}ABC=\frac{1}{2}\angle{}A'B'C'$.
 $\therefore\angle1=\angle2$ (____________________).
 (图: (2) 两个相等的角 $\angle{}ABC$ 与 $\angle{}A'B'C'$ 及其平分线 $BD$, $B'D'$)
 

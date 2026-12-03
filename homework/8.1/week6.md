@@ -58,7 +58,7 @@ $(3,6)$, $(-7,9)$, $(6,-1)$, $(-3,-5)$, $(0,10)$.
 
 ## 练习 | 13.3.2 等边三角形
 
-$\rm{Rt}\triangle{}ABC$ 中, $\angle{}C=90^{\circ}$, $\angle{}B=2\angle{}A$, $\angle{}B$ 和 $\angle{}A$ 各是多少度? 边 $AB$ 与 $BC$ 之间有什么关系?
+$\mathrm{Rt}\triangle{}ABC$ 中, $\angle{}C=90^{\circ}$, $\angle{}B=2\angle{}A$, $\angle{}B$ 和 $\angle{}A$ 各是多少度? 边 $AB$ 与 $BC$ 之间有什么关系?
 
 ## 习题 13.3 | 13.3 等腰三角形
 

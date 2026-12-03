@@ -32,7 +32,7 @@
 3. 如图是两个全等三角形, 图中的字母表示三角形的边长, 则 $\angle1$ 等于多少度?
 (图: 两个全等三角形, 第一个三角形边长标 $a$, $b$, $c$, 内角标 $54^{\circ}$, $60^{\circ}$; 第二个三角形边长标 $b$, $c$, 对应角标 $\angle1$)
 
-4. 如图, $\triangle{}EFG\cong\triangle{}NMH$, $\angle{}F$ 和 $\angle{}M$ 是对应角, 在 $\triangle{}EFG$ 中, $FG$ 是最长边. 在 $\triangle{}NMH$ 中, $MH$ 是最长边. $EF=2.1\,\rm{cm}$, $EH=1.1\,\rm{cm}$, $NH=3.3\,\rm{cm}$.
+4. 如图, $\triangle{}EFG\cong\triangle{}NMH$, $\angle{}F$ 和 $\angle{}M$ 是对应角, 在 $\triangle{}EFG$ 中, $FG$ 是最长边. 在 $\triangle{}NMH$ 中, $MH$ 是最长边. $EF=2.1\,\mathrm{cm}$, $EH=1.1\,\mathrm{cm}$, $NH=3.3\,\mathrm{cm}$.
 (1) 写出其他对应边及对应角;
 (2) 求线段 $NM$ 及线段 $HG$ 的长度.
 (图: 两个三角形 EFG 与 NMH 相交叠, E, H, M 在一条直线上, F, G, N 在一条直线上)
